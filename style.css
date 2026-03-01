@@ -1,0 +1,82 @@
+h1{
+    color: rgb(255, 255, 255);
+    font-family: 'Arial', sans-serif;
+    border-radius: 20px;
+}
+#welcome-message{
+    border: 2px solid  rgb(150, 40, 214);
+    border-radius: 20px;
+    text-align: center;
+    font-size: 25px;
+}
+.contacts{
+     color: black;
+    text-align: center;
+    font-size: 15px;
+    font-weight: 800;
+}
+#linkedin-link, #email-link, #github-link{
+    color: black;
+    text-decoration: none;
+}
+body{
+    background-color: rgb(240, 238, 255);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    margin-left: 150px;
+}
+.navigation{
+    list-style-type: none;
+    text-decoration: none;
+    margin: 0;
+    padding: 0px;
+    width: 110px;
+    height: 100%;
+    position:  fixed;
+    text-align:left;
+    overflow: auto;
+    font-size: 20px;
+    top: 0px;            /* starts at the very top */
+    left: 0;           /* sticks to the left edge */
+    height: 100%;      /* full height of the page */
+    background-color: rgb(150, 40, 214);
+
+}
+.navigation li a{
+    display: block;
+    color: rgb(255, 255, 255);
+    padding: 12px 16px;
+    text-decoration: none;
+    font-size: 18px;
+}
+.navigation li a:hover{
+    background-color: rgb(255, 255, 255);
+    color: rgb(0, 0, 0);  
+}
+.navigation li :active{
+    background-color: rgb(255, 255, 255);
+    color: rgb(0, 0, 0);
+#objective{
+    margin-right: 20px;
+    text-align: justify;
+}
+#line1 obj{
+    margin-right: 20px;
+    margin-left: 20px;
+    text-align: center;
+    font-weight: 600;
+}
+#skills{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 20px;
+}
+.About{
+    margin-left: 50%;
+    text-align: justify;
+    margin-right: 20px;
+    text-decoration: none;
+}
+}
